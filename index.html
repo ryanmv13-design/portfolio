@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | Analytics & Automation</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans antialiased">
+
+    <header class="max-w-5xl mx-auto px-6 py-8 flex justify-between items-center border-b border-gray-800">
+        <div class="text-xl font-bold tracking-tight bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
+            Your Name
+        </div>
+        <nav class="space-x-6 text-sm font-medium text-gray-400">
+            <a href="#about" class="hover:text-white transition">About</a>
+            <a href="#projects" class="hover:text-white transition">Projects</a>
+            <a href="#experience" class="hover:text-white transition">Experience</a>
+        </nav>
+    </header>
+
+    <section id="about" class="max-w-5xl mx-auto px-6 py-20">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
+                Bridging the gap between <span class="text-blue-400">Data Analytics</span> and <span class="text-emerald-400">Intelligent Automation</span>.
+            </h1>
+            <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+                I build robust data pipelines, interactive business intelligence dashboards, and AI-driven automation workflows that turn complex data into actionable business ROI. 
+            </p>
+            <div class="flex space-x-4">
+                <a href="#projects" class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-lg font-medium transition text-sm">View My Work</a>
+                <a href="https://github.com" target="_blank" class="bg-gray-800 hover:bg-gray-700 text-gray-200 px-6 py-3 rounded-lg font-medium transition text-sm border border-gray-700">GitHub Profile</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-6 py-12 border-t border-gray-900">
+        <h2 class="text-2xl font-bold mb-8">Technical Core</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 bg-gray-900 rounded-xl border border-gray-800">
+                <div class="text-blue-400 font-semibold mb-2">Data & Analytics</div>
+                <p class="text-sm text-gray-400">Advanced SQL querying, ETL pipeline design, data warehousing, and predictive modeling.</p>
+            </div>
+            <div class="p-6 bg-gray-900 rounded-xl border border-gray-800">
+                <div class="text-emerald-400 font-semibold mb-2">Business Intelligence</div>
+                <p class="text-sm text-gray-400">Crafting high-impact, interactive executive dashboards using Tableau and Excel.</p>
+            </div>
+            <div class="p-6 bg-gray-900 rounded-xl border border-gray-800">
+                <div class="text-purple-400 font-semibold mb-2">AI & Automation</div>
+                <p class="text-sm text-gray-400">Designing intelligent workflows, webhook integrations, and custom LLM applications using n8n and AI tools.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-20 border-t border-gray-900">
+        <h2 class="text-2xl font-bold mb-12">Featured Projects</h2>
+        
+        <div class="space-y-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-purple-400 bg-purple-950/50 px-3 py-1 rounded-full border border-purple-900">Intelligent Automation</span>
+                    <h3 class="text-2xl font-bold mt-4 mb-4">AI-Powered Workflow Automation Pipeline</h3>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+                        Developed an end-to-end automation tool using **n8n** and **Claude** to ingest external document feeds, extract critical business metadata, and automatically route structured outputs directly into SQL databases. Reduced manual processing time by over 80%.
+                    </p>
+                    <div class="flex space-x-3 text-xs font-mono text-gray-400">
+                        <span class="bg-gray-900 px-3 py-1 rounded border border-gray-800">n8n</span>
+                        <span class="bg-gray-900 px-3 py-1 rounded border border-gray-800">Claude API</span>
+                        <span class="bg-gray-900 px-3 py-1 rounded border border-gray-800">SQL</span>
+                    </div>
+                </div>
+                <div class="aspect-video bg-gray-900 rounded-xl border border-gray-800 flex items-center justify-center relative overflow-hidden group">
+                    <div class="text-center p-6 text-sm text-gray-500">
+                        <p class="font-medium text-gray-400 mb-1">[ Video Demo Placeholder ]</p>
+                        <p class="text-xs">Embed your 1-2 min Loom or YouTube walkthrough here</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="lg:order-2">
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-950/50 px-3 py-1 rounded-full border border-emerald-900">Data Analytics & BI</span>
+                    <h3 class="text-2xl font-bold mt-4 mb-4">Enterprise Price Risk & Supply Analytics Tool</h3>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+                        Engineered an executive-level **Tableau** dashboard sitting on top of an **Alteryx** ETL pipeline. The tool blends live inventory metrics, complex derivative positions, and historical supply chain logs to give risk managers real-time exposure analytics.
+                    </p>
+                    <div class="flex space-x-3 text-xs font-mono text-gray-400">
+                        <span class="bg-gray-900 px-3 py-1 rounded border border-gray-800">Tableau</span>
+                        <span class="bg-gray-900 px-3 py-1 rounded border border-gray-800">Alteryx</span>
+                        <span class="bg-gray-900 px-3 py-1 rounded border border-gray-800">Snowflake</span>
+                    </div>
+                </div>
+                <div class="aspect-video bg-gray-900 rounded-xl border border-gray-800 flex items-center justify-center">
+                    <div class="text-center p-6 text-sm text-gray-500">
+                        <p class="font-medium text-gray-400 mb-1">[ Tableau Dashboard Screenshot ]</p>
+                        <p class="text-xs">Place an image link or interactive frame here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="max-w-5xl mx-auto px-6 py-12 border-t border-gray-900 text-center text-sm text-gray-500">
+        <p>&copy; 2026 Your Name. Built with Tailwind CSS & Hosted via GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
